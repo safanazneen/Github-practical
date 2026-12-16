@@ -1,0 +1,15 @@
+GIT PRACTICAL
+
+Objective:
+To understand basic Git and GitHub operations.
+
+Practical tasks:
+1. Create a remote repository on GitHub.
+2. Clone the repository to the local machine.
+3. Modify the files locally.
+4. Stage and commit the changes.
+5. Push the changes to the remote repository.
+
+Student: Safa Nazneen
+Course: B.Tech Data Science
+University: Woxsen University
